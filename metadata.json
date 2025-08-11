@@ -1,0 +1,8 @@
+{
+  "name": "Carbon App - Automotive Detailing Management",
+  "description": "A comprehensive platform for managing automotive aesthetics services, focusing on product and stock management. This phase allows business owners to perform CRUD operations on products, track stock movements, and receive low-stock alerts, with AI-powered features for enhanced productivity.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "prompt": ""
+}
